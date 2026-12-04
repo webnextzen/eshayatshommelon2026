@@ -1,0 +1,394 @@
+@font-face{font-family:'Muniriya Serif';src:url('fonts/NotoSerifBengali-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Muniriya Serif';src:url('fonts/NotoSerifBengali-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Muniriya Sans';src:url('fonts/NotoSansBengali-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Muniriya Sans';src:url('fonts/NotoSansBengali-Bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap}
+
+:root{
+  --navy:#061f59;
+  --navy-hover:#0c3076;
+  --gold:#d6a000;
+  --gold-bright:#efbe27;
+  --gold-soft:#faf6e9;
+  --ink:#25324a;
+  --muted:#5c6779;
+  --line:#e1e6ee;
+  --surface:#f6f8fb;
+  --font:'Muniriya Serif','Noto Serif Bengali','Kalpurush','SolaimanLipi','Vrinda',serif;
+  --font-ui:var(--font);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;border-top:4px solid var(--gold);background:#fff;color:var(--ink);font-family:var(--font-ui);font-size:16px;font-weight:400;line-height:1.8}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+a{text-underline-offset:4px}
+button,a{-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
+::selection{background:#e2e9f6;color:var(--navy)}
+:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+.skip-link{position:absolute;left:16px;top:-120px;z-index:150;background:#fff;color:var(--navy);padding:10px 18px;border:2px solid var(--gold);border-radius:8px}
+.skip-link:focus{top:12px}
+.site-shell{width:min(1120px,calc(100% - 64px));margin:0 auto}
+
+/* A clear, centered identity with comfortable Bengali line spacing. */
+.hero{text-align:center;padding:34px 0 44px;border-bottom:1px solid var(--line)}
+.bismillah{display:flex;align-items:center;justify-content:center;gap:14px;margin:0;color:var(--navy);font-family:var(--font);font-size:16px;line-height:1.8}
+.bismillah::before,.bismillah::after{content:'';width:28px;height:1px;background:var(--gold)}
+.logo-wrap{width:142px;max-width:36vw;margin:24px auto 20px}
+.organization-logo{width:100%;height:auto;object-fit:contain}
+/* Keep the complete name on one line using the same font, weight and size. */
+h1{max-width:900px;margin:0 auto 20px;color:var(--navy);font-family:var(--font);font-size:min(50px,calc((100vw - 64px)/14.8));font-weight:700;line-height:1.55;letter-spacing:normal;white-space:nowrap;text-wrap:nowrap}
+.country-line{display:inline;margin:0;font:inherit;color:inherit}
+.lineage{max-width:790px;margin:0 auto 24px;color:#44516a;font-family:var(--font);font-size:18px;font-weight:400;line-height:1.95;text-wrap:pretty}
+
+/* Two source quotations placed after the principles. */
+.speeches{display:grid;gap:20px;max-width:960px;margin:32px auto 0}
+.speech-card{margin:0;padding:24px 28px;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;background:#fff;break-inside:avoid}
+.speech-attribution{max-width:870px;margin:0 auto;color:var(--ink);font-family:var(--font);font-size:17px;font-weight:400;line-height:1.95;text-align:center;text-wrap:pretty;overflow-wrap:break-word}
+.speech-name{color:var(--navy);font-size:1.12em;font-weight:700}
+.speech-label{display:inline-block;margin:13px auto 14px;padding:4px 15px;border-radius:100px;background:var(--navy);color:#fff;font-family:var(--font-ui);font-size:14px;font-weight:700;line-height:1.8}
+.speech-text{margin:0;color:var(--navy);font-family:var(--font);font-size:21px;font-weight:700;line-height:1.95;text-align:center;text-wrap:pretty;overflow-wrap:break-word}
+.speech-text p{margin:0}
+
+.principles-strip{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 26px;max-width:960px;margin:30px auto 0;padding:17px 24px;border:1px solid #e8dfc8;border-radius:12px;background:#fcfbf7}
+.principles-strip h2{margin:0;color:var(--navy);font-family:var(--font);font-size:19px;font-weight:700;line-height:1.7}
+.principles-strip ul{display:flex;justify-content:center;flex-wrap:nowrap;gap:8px 20px;max-width:100%;list-style:none;margin:0;padding:0;color:var(--navy);font-size:15px;line-height:1.8}
+.principles-strip li{display:flex;align-items:center;flex:0 0 auto;gap:9px;white-space:nowrap}
+.principles-strip li::before{content:'';flex:none;width:4px;height:4px;border-radius:50%;background:var(--gold)}
+
+/* Six equal navigation cards, each with a title and a useful description. */
+#topics{padding:50px 0 64px;scroll-margin-top:20px}
+.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+.section-heading h2{margin:0;color:var(--navy);font-family:var(--font);font-size:30px;font-weight:700;line-height:1.55}
+.section-heading p{margin:0 0 3px;color:var(--muted);font-size:14px;line-height:1.8}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic-tile{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;min-height:330px;padding:25px 24px 22px;border:1px solid var(--navy);border-radius:16px;background:var(--navy);color:#fff;text-align:center;white-space:normal;letter-spacing:normal;box-shadow:0 5px 18px rgba(6,31,89,.07);transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.topic-tile::after{content:'';position:absolute;left:24px;right:24px;bottom:0;height:3px;border-radius:2px 2px 0 0;background:var(--gold)}
+.topic-top{display:flex;align-items:center;justify-content:center;width:100%;margin-bottom:15px}
+.topic-icon{display:grid;place-items:center;flex:none;width:72px;height:78px;border:1px solid var(--gold);border-radius:40px 40px 16px 16px;background:#fff;color:var(--navy);box-shadow:0 0 0 5px rgba(255,255,255,.09)}
+.topic-icon img{width:44px;height:44px;object-fit:contain}
+
+.topic-title{display:block;width:100%;color:#fff;font-family:var(--font);font-size:25px;font-weight:700;line-height:1.6;text-wrap:balance;text-align:center}
+.topic-description{display:block;width:100%;margin:6px 0 20px;color:#dce4f1;font-size:14px;font-weight:400;line-height:1.85;text-align:center}
+.topic-action{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:auto;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:400;line-height:1.8}
+.topic-action svg{flex:none;width:30px;height:30px;padding:5px;border-radius:50%;background:#fff;color:var(--navy)}
+.topic-tile:hover{background:var(--navy-hover);transform:translateY(-3px);box-shadow:0 12px 28px rgba(6,31,89,.16)}
+.topic-tile:active{transform:translateY(0)}
+
+/* Contact details: white background, navy headings and email, black text. */
+.footer{border-top:1px solid var(--line);background:#fff;color:#000;text-align:center}
+.footer-inner{width:min(1120px,calc(100% - 64px));margin:0 auto;padding:54px 0 24px}
+.footer h2{margin:0;color:var(--navy);font-family:var(--font);font-size:32px;font-weight:700;line-height:1.6}
+.footer-accent{width:52px;height:2px;margin:13px auto 30px;background:var(--gold)}
+.address-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;text-align:start}
+.address-card{min-width:0;padding:24px 22px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.address-card h3{display:flex;align-items:flex-start;gap:9px;margin:0 0 14px;color:var(--navy);font-family:var(--font);font-size:19px;font-weight:700;line-height:1.65}
+.address-pin{display:block;flex:none;margin-top:4px;color:var(--navy);line-height:1}
+.address-card address{color:#000;font-size:15px;font-style:normal;font-weight:400;line-height:1.95;overflow-wrap:break-word}
+.footer-email{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;margin:28px auto 30px;padding:12px 20px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);text-decoration:none;font-family:var(--font-ui);font-size:14px;line-height:1.7;transition:background .18s ease,border-color .18s ease}
+.footer-email svg{flex:none}
+.footer-email span{min-width:0;overflow-wrap:anywhere}
+.footer-email:hover{background:var(--surface);border-color:var(--navy);text-decoration:underline}
+.footer-divider{border-top:1px solid var(--line);margin-bottom:20px}
+.footer-brand{margin:0;color:#000;font-size:14px;font-weight:400;line-height:1.8}
+
+/* Reading dialog: a consistent text measure and a calmer heading hierarchy. */
+body.modal-open{overflow:hidden}
+.modal-backdrop{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(6,22,55,.7);backdrop-filter:blur(5px)}
+.modal-window{display:flex;flex-direction:column;width:min(1020px,100%);height:min(920px,calc(100dvh - 48px));overflow:hidden;border-top:3px solid var(--gold);border-radius:18px;background:#fff;box-shadow:0 24px 90px rgba(0,17,48,.26)}
+.modal-window:focus{outline:none}
+.modal-bar{position:relative;z-index:1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;min-height:96px;padding:17px 24px;border-bottom:1px solid var(--line);background:#fff}
+.modal-heading{min-width:0;text-align:center}
+.modal-heading .eyebrow{color:var(--muted);font-family:var(--font-ui);font-size:11px;font-weight:400;line-height:1.8}
+.modal-heading h2{margin:4px 0 0;color:var(--navy);font-family:var(--font);font-size:27px;font-weight:700;line-height:1.55}
+.icon-button{display:flex;align-items:center;justify-content:center;gap:9px;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);transition:background .18s ease}
+.icon-button:hover{background:#f0f3f9}
+.back-button{font-family:var(--font-ui);font-size:13px;font-weight:400}
+.back-button span:first-child{font-size:21px;line-height:1}
+.x-button{font-family:var(--font);font-size:30px;font-weight:400;line-height:1}
+.modal-scroller{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c4ccda transparent}
+.article-content{max-width:820px;margin:0 auto;padding:36px 42px 28px;color:var(--ink);font-family:var(--font);font-size:18px;font-weight:400;line-height:1.95;text-align:start;overflow-wrap:break-word;word-break:normal}
+.article-content h3,.article-content h4{color:var(--navy);font-family:var(--font);font-weight:700;text-align:start;letter-spacing:normal;text-wrap:pretty}
+.article-content h3{position:relative;margin:40px 0 24px;padding-bottom:15px;font-size:28px;line-height:1.6}
+.article-content h3:first-child{margin-top:0}
+.article-content h3::after{content:'';position:absolute;bottom:0;left:0;width:46px;height:2px;background:var(--gold)}
+.article-content h4{margin:32px 0 12px;font-size:22px;line-height:1.65}
+.article-content p{margin:0 0 19px}
+.article-content p.article-lead{margin:0 0 30px;padding:20px 22px;border:1px solid var(--line);border-radius:12px;background:#f7f9fc;color:#35486b;font-size:19px;font-weight:400;line-height:1.95;text-align:start}
+.article-content p strong{color:var(--navy);font-weight:700}
+.article-content[data-section='intro'] p:not(.article-lead)>strong:first-child{display:block;margin:28px 0 8px;font-size:21px;line-height:1.65}
+.article-content .quran-quote{margin:24px 0 28px;padding:19px 22px;border-left:3px solid var(--gold);border-radius:8px;background:var(--gold-soft);color:var(--navy);font-size:18px;font-weight:400;line-height:1.95;text-align:start}
+.article-content .source-note{color:var(--muted);font-family:var(--font-ui);font-size:13px;line-height:1.9}
+.content-list{list-style:none;counter-reset:contentcounter;margin:8px 0 30px;padding:0}
+.content-list li{position:relative;counter-increment:contentcounter;padding:18px 12px 18px 48px;border-bottom:1px solid var(--line);line-height:1.95}
+.content-list li::before{content:counter(contentcounter,bengali);position:absolute;top:21px;left:0;display:grid;place-items:center;min-width:30px;height:30px;padding:1px 5px 0;border:1px solid #e7dcb7;border-radius:8px;background:var(--gold-soft);color:var(--navy);font-family:var(--font-ui);font-size:13px;font-weight:700;line-height:1}
+.content-list li:last-child{border-bottom:0}
+.events-list li,.publications-list li{padding-left:56px}
+.events-list li::before,.publications-list li::before{left:12px}
+.events-list li:nth-child(odd),.publications-list li:nth-child(odd){border-radius:9px;background:#f7f9fc}
+.feature-item{display:grid;grid-template-columns:38px minmax(0,1fr);gap:16px;align-items:start;padding:24px 0;border-bottom:1px solid var(--line)}
+.feature-item:last-child{border-bottom:0}
+.feature-number{display:grid;place-items:center;width:36px;height:36px;padding-top:2px;border:1px solid #e7dcb7;border-radius:10px;background:var(--gold-soft);color:var(--navy);font-family:var(--font-ui);font-size:14px;font-weight:700;line-height:1}
+.feature-item h4{margin:0 0 8px;font-size:21px;line-height:1.65}
+.feature-item p{margin:0}
+.content-image{display:block;max-width:100%;margin:30px 0 38px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfcfd;text-align:center}
+.content-image img{width:auto;height:auto;max-width:100%;max-height:580px;object-fit:contain;margin:0 auto;border-radius:6px;cursor:zoom-in}
+.content-image figcaption{margin:12px 0 0;color:var(--muted);font-family:var(--font-ui);font-size:13px;line-height:1.85;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.gallery .content-image{align-self:start;margin:0;padding:10px}
+.gallery img{max-height:340px}
+.modal-section-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;width:100%;max-width:820px;margin:0 auto 28px;padding:24px 42px 0;border-top:1px solid var(--line)}
+.nav-btn{justify-self:start;min-height:44px;padding:11px 18px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);font-family:var(--font-ui);font-size:14px;font-weight:400;line-height:1.7;transition:background .18s ease}
+.nav-btn:hover{background:#f0f3f9}
+#next-section{justify-self:end;border-color:var(--navy);background:var(--navy);color:#fff}
+#next-section:hover{background:var(--navy-hover)}
+.nav-btn:disabled{visibility:hidden}
+.section-position{color:var(--muted);font-family:var(--font-ui);font-size:12px;line-height:1.6;white-space:nowrap}
+
+/* Original-size photo viewer. Keep intrinsic dimensions in both axes. */
+.image-viewer{position:fixed;inset:0;z-index:130;background:rgba(0,0,0,.94);display:flex;flex-direction:column;overflow:hidden}
+.viewer-toolbar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:10px 18px;background:var(--navy);color:#fff;border-bottom:2px solid var(--gold);font-family:var(--font-ui)}
+.viewer-info{display:flex;flex-direction:column;line-height:1.7}
+.viewer-info strong{font-size:15px}
+.viewer-info span{font-size:13px}
+.viewer-close{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid rgba(255,255,255,.5);border-radius:8px;background:transparent;color:#fff;font:32px var(--font);line-height:1}
+.viewer-close:hover{background:rgba(255,255,255,.15)}
+.viewer-viewport{flex:1;min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;scroll-behavior:auto}
+.viewer-stage{display:flex;width:max-content;min-width:100%;min-height:100%;padding:18px}
+.image-viewer img{flex:none;display:block;width:auto;height:auto;max-width:none;max-height:none;margin:auto}
+.viewer-close:focus-visible,.viewer-viewport:focus-visible{outline:3px solid var(--gold-bright);outline-offset:-3px}
+.viewer-status{flex:none;margin:0;padding:16px 18px;background:#151a24;color:#fff;font-family:var(--font-ui);font-size:14px;line-height:1.7;text-align:center}
+.image-viewer[data-state="loading"] #viewer-image,.image-viewer[data-state="error"] #viewer-image{visibility:hidden}
+
+@media(max-width:900px){
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .address-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .address-card:last-child{grid-column:1/-1}
+  .topic-title{font-size:24px}
+}
+@media(max-width:620px){
+  .site-shell,.footer-inner{width:calc(100% - 32px)}
+  .hero{padding:26px 0 32px}
+  .bismillah{gap:10px;font-size:14px}
+  .bismillah::before,.bismillah::after{width:20px}
+  .logo-wrap{width:112px;margin:20px auto 18px}
+  h1{margin-bottom:18px;font-size:min(50px,calc((100vw - 32px)/14.8));line-height:1.55}
+  .lineage{margin-bottom:6px;font-size:16px;line-height:1.95}
+  .speeches{gap:16px;margin-top:24px}
+  .speech-card{padding:20px 16px;border-radius:12px}
+  .speech-attribution{font-size:15px;line-height:1.95}
+  .speech-label{margin:12px auto;padding:4px 13px;font-size:14px}
+  .speech-text{font-size:18px;line-height:1.95;text-align:start}
+  .principles-strip{flex-direction:column;gap:8px;margin-top:24px;padding:16px 8px}
+  .principles-strip h2{font-size:18px}
+  .principles-strip ul{gap:4px;font-size:min(14px,3.6vw)}
+  .principles-strip li{gap:4px}
+  .principles-strip li::before{width:3px;height:3px}
+  #topics{padding:34px 0 44px}
+  .section-heading{display:block;margin-bottom:20px}
+  .section-heading h2{font-size:26px}
+  .section-heading p{margin:7px 0 0;font-size:14px}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .topic-tile{display:flex;flex-direction:column;align-items:center;min-height:270px;padding:18px 10px 16px;border-radius:16px;text-align:center}
+  .topic-tile::after{left:12px;right:12px;height:2px}
+  .topic-top{display:flex;justify-content:center;width:100%;margin:0 0 12px}
+  .topic-icon{width:54px;height:60px;border-radius:31px 31px 12px 12px;box-shadow:0 0 0 4px rgba(255,255,255,.09)}
+  .topic-icon img{width:36px;height:36px}
+
+  .topic-title{display:flex;align-items:center;justify-content:center;min-height:3.1em;font-size:clamp(18px,4.5vw,21px);line-height:1.55;text-align:center;overflow-wrap:break-word}
+  .topic-description{margin:6px 0 14px;font-size:13px;line-height:1.7;text-align:center;overflow-wrap:break-word}
+  .topic-action{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;width:100%;margin-top:auto;padding-top:11px;font-size:12px;line-height:1.7}
+  .topic-action svg{width:22px;height:22px;padding:3px}
+  .footer-inner{padding:38px 0 20px}
+  .footer h2{font-size:27px}
+  .footer-accent{margin-bottom:25px}
+  .address-grid{grid-template-columns:1fr;gap:14px}
+  .address-card:last-child{grid-column:auto}
+  .address-card{padding:21px 19px}
+  .address-card h3{font-size:19px}
+  .address-card address{font-size:15px}
+  .footer-email{margin:24px auto;padding:11px 14px;font-size:13px}
+  .footer-brand{font-size:13px}
+  .modal-backdrop{padding:0;align-items:stretch}
+  .modal-window{width:100%;height:100dvh;max-height:100dvh;border-radius:0}
+  .modal-bar{min-height:80px;gap:8px;padding:12px 14px}
+  .modal-heading .eyebrow{display:none}
+  .modal-heading h2{margin:0;font-size:22px;line-height:1.6}
+  .icon-button{min-width:42px;min-height:42px;padding:7px 10px}
+  .back-label{display:none}
+  .article-content{padding:26px 20px 22px;font-size:17px;line-height:1.95}
+  .article-content h3{margin-top:32px;font-size:24px}
+  .article-content h4{font-size:21px}
+  .article-content p.article-lead{padding:16px;font-size:18px}
+  .article-content[data-section='intro'] p:not(.article-lead)>strong:first-child{font-size:20px}
+  .article-content .quran-quote{padding:16px 17px;font-size:17px}
+  .content-list li{padding:16px 10px 16px 43px}
+  .content-list li::before{top:19px;min-width:28px;height:28px;font-size:12px}
+  .events-list li,.publications-list li{padding-left:49px}
+  .events-list li::before,.publications-list li::before{left:9px}
+  .feature-item{grid-template-columns:32px minmax(0,1fr);gap:12px;padding:21px 0}
+  .feature-number{width:32px;height:32px;font-size:13px}
+  .feature-item h4{font-size:20px}
+  .content-image{margin:25px 0 30px;padding:10px;border-radius:10px}
+  .content-image img{max-height:480px}
+  .content-image figcaption{font-size:12px}
+  .gallery{grid-template-columns:1fr;gap:16px}
+  .modal-section-nav{gap:10px;padding:20px 20px 0;margin-bottom:22px}
+  .nav-btn{padding:10px 12px;font-size:13px}
+  .section-position{font-size:11px}
+}
+@media(max-width:359px){
+  .topic-grid{gap:10px}
+  .topic-tile{min-height:254px;padding:17px 8px 15px;border-radius:14px}
+  .topic-icon{width:50px;height:56px;border-radius:28px 28px 11px 11px}
+  .topic-title{font-size:18px}
+  .topic-top{margin-bottom:12px}
+  .topic-description{font-size:12px}
+  .topic-action{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .topic-tile,.icon-button,.nav-btn,.footer-email{transition:none}
+}
+@media print{
+  body{border:0}
+  body.modal-open #page-content,.modal-bar,.modal-section-nav,.image-viewer{display:none!important}
+  body:not(.modal-open) .modal-backdrop{display:none!important}
+  body.modal-open .modal-backdrop{position:static;display:block!important;padding:0;background:none}
+  .modal-window{display:block!important;width:100%;height:auto;border:0;border-radius:0;box-shadow:none;overflow:visible}
+  .modal-scroller{overflow:visible}
+  .article-content{max-width:none;padding:0 8mm;font-size:12px;line-height:1.8}
+  .content-image img{max-height:200mm}
+  .content-image{break-inside:avoid}
+  h3,h4{break-after:avoid}
+  .topic-tile{break-inside:avoid;box-shadow:none;background:#fff!important;color:#000;border-color:#a9b4c8}
+  .topic-title,.topic-description,.topic-action{color:#000}
+  .topic-action{border-color:#ced5df}
+  .topic-tile::after{display:none}
+}
+
+/* Casual copy/save deterrents; rendered content is not access-controlled. */
+#page-content,
+#section-modal,
+#image-viewer{
+  -webkit-user-select:none;
+  user-select:none;
+  -webkit-touch-callout:none;
+}
+#page-content img,
+#section-modal img,
+#image-viewer img{
+  -webkit-user-drag:none;
+  -webkit-touch-callout:none;
+}
+
+/* Optional exceptions and normal editing behavior for future form fields. */
+.allow-copy,
+.allow-copy *,
+input,
+textarea,
+select,
+[contenteditable=""],
+[contenteditable="true"],
+[contenteditable="plaintext-only"]{
+  -webkit-user-select:text;
+  user-select:text;
+  -webkit-touch-callout:default;
+}
+
+/* Biography introduction: centered, unboxed heading treatment. */
+.article-content[data-section="intro"] p.article-lead{margin:0 0 24px;padding:0;border:0;border-radius:0;background:transparent;color:#171717;font-size:17px;font-weight:700;line-height:2;text-align:center}
+.article-content[data-section="intro"] p.article-lead + h3{margin:24px 0 24px;padding-bottom:15px;font-size:22px;line-height:1.7;text-align:center}
+.article-content[data-section="intro"] p.article-lead + h3::after{left:50%;transform:translateX(-50%);width:115px;height:3px;border-radius:2px}
+@media(max-width:620px){.article-content[data-section="intro"] p.article-lead{font-size:16px}.article-content[data-section="intro"] p.article-lead + h3{font-size:20px}}
+
+/* Principles and objectives: plain Bengali numbering, matching reference. */
+.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) .content-list{margin:8px 0 30px;padding:0}
+.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) .content-list li{padding:13px 8px 13px 34px;border-bottom:1px solid #e7e2d9;color:#171717;font-family:var(--font);font-size:17px;line-height:1.9;text-align:justify}
+.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) .content-list li::before{content:counter(contentcounter,bengali) ".";top:13px;left:4px;display:block;min-width:0;width:auto;height:auto;padding:0;border:0;border-radius:0;background:none;color:var(--navy);font-family:var(--font);font-size:17px;font-weight:700;line-height:1.9}
+.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) .content-list li:last-child{border-bottom:0}
+.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) h3{margin:38px 0 22px;padding-bottom:15px;text-align:center;font-size:23px;line-height:1.7}
+.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) h3:first-child{margin-top:0}
+.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) h3::after{left:50%;transform:translateX(-50%);width:115px;height:3px;border-radius:2px}
+@media(max-width:620px){.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) .content-list li{font-size:16px;padding-left:34px}.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) .content-list li::before{font-size:16px}.article-content:is([data-section="principles"],[data-section="events"],[data-section="publications"]) h3{font-size:20px}}
+
+/* Match homepage principles text to the Bengali serif headings. */
+.principles-strip, .principles-strip h2, .principles-strip p, .principles-strip strong { font-family: var(--font); }
+
+/* Tariqat features: inline Bengali numbering and bold labels. */
+.feature-item{display:block;padding:0;margin:0 0 12px;border:0;line-height:inherit}
+.feature-item > div{display:inline}
+.feature-item .feature-number{display:inline;width:auto;height:auto;padding:0;margin:0 4px 0 0;border:0;border-radius:0;background:none;color:inherit;font-family:var(--font);font-size:inherit;font-weight:700;line-height:inherit}
+.feature-item h4{display:inline;margin:0;color:inherit;font-family:var(--font);font-size:inherit;font-weight:700;line-height:inherit}
+.feature-item p{display:inline;margin:0;line-height:inherit}
+
+/* Keep footer institution names on one line on phones and tablets. */
+@media screen and (max-width:1024px){
+  .address-grid{grid-template-columns:1fr;text-align:center}
+  .address-card:last-child{grid-column:auto}
+  .address-card{padding-inline:10px;container-type:inline-size}
+  .address-card h3{justify-content:center}
+  .address-card address strong{display:inline-block;white-space:nowrap;font-size:clamp(8px,3.6cqi,15px);overflow-wrap:normal}
+}
+
+/* Match biography heading treatment for post-beshal miracles. */
+.article-content p.article-lead.miracle-intro{margin:0 0 24px;padding:0;border:0;border-radius:0;background:transparent;color:#171717;font-size:17px;font-weight:700;line-height:2;text-align:center}
+.article-content h3.miracle-subheading{margin:24px 0 24px;padding-bottom:15px;font-size:22px;line-height:1.7;text-align:center}
+.article-content h3.miracle-subheading::after{left:50%;transform:translateX(-50%);width:115px;height:3px;border-radius:2px}
+@media(max-width:620px){.article-content p.article-lead.miracle-intro{font-size:16px}.article-content h3.miracle-subheading{font-size:20px}}
+
+/* Preserve the three attribution lines on narrow screens. */
+.speech-line{display:block}
+@media screen and (max-width:767px){
+ .speech-attribution{container-type:inline-size;text-wrap:initial;overflow-wrap:normal}
+ .speech-line{white-space:nowrap;font-size:min(15px,2.65cqi);line-height:2.1}
+}
+
+/* Homepage principles: outlined pills without bullets. */
+.principles-strip { flex-direction: column; gap: 12px; }
+.principles-strip .principles-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-family: var(--font); font-size: 15px; font-weight: 700; color: var(--navy); }
+.principles-strip .principles-pills li { padding: 5px 13px; border: 1px solid #d9dfeb; border-radius: 999px; line-height: 1.7; background: transparent; }
+.principles-strip .principles-pills li::before { content: none; display: none; }
+@media (max-width: 600px) { .principles-strip .principles-pills { gap: 5px; font-size: clamp(12px, 3.3vw, 15px); } .principles-strip .principles-pills li { padding: 4px 9px; } }
+
+/* Keep all five homepage principles on one row on mobile. */
+@media (max-width: 600px) {
+ .principles-strip { padding-inline: 5px; container-type: inline-size; }
+ .principles-strip .principles-pills { flex-wrap: nowrap; gap: 3px; width: 100%; font-size: min(13px, 3.65cqi); }
+ .principles-strip .principles-pills li { padding: 4px min(6px, 1.1cqi); white-space: nowrap; }
+}
+
+/* Match the homepage principles heading to the principle labels. */
+.principles-strip h2 { font-family: var(--font); font-weight: 700; }
+.principles-strip .principles-pills li { font-family: inherit; font-weight: inherit; }
+
+/* Unified typography across all page sections and controls. */
+body, body *, body *::before, body *::after { font-family: var(--font) !important; }
+
+/* Fit each attribution line to its available width. */
+.speech-attribution{overflow-wrap:normal;text-wrap:initial;min-width:0}
+.speech-attribution .speech-line{display:block;white-space:nowrap;font-size:18px;line-height:1.95}
+@media(max-width:767px){.speech-card{padding-inline:10px}.speech-attribution .speech-line{font-size:min(18px,3.2cqi)}}
+
+/* Fit the five principle pills together on a single row. */
+.principles-strip .principles-pills { width:100%; max-width:100%; flex-wrap:nowrap; font-size:18px; gap:clamp(3px,1vw,8px); }
+.principles-strip .principles-pills li { flex:0 0 auto; white-space:nowrap; padding:5px .65em; }
+@media(max-width:600px){.principles-strip .principles-pills li{padding:4px .35em}.principles-strip .principles-pills{gap:3px;font-size:min(18px,3.65cqi)}}
+
+/* Reusable single-line footer institution names. */
+.footer .address-card address .auto-fit-text {
+  display:block; width:100%; max-width:100%; min-width:0;
+  box-sizing:border-box; font-family:var(--font); font-size:18px;
+  font-weight:700; line-height:1.95; text-align:center;
+  white-space:nowrap; overflow-wrap:normal;
+}
+@media(max-width:1024px){
+  .footer .address-card address .auto-fit-text{font-size:min(18px,3.6cqi)}
+}
+
+/* Fit every footer line, preserving heading and body weights. */
+.footer .auto-fit-text{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;white-space:nowrap;overflow-wrap:normal;text-align:center;font-family:var(--font)!important}
+.footer .address-card address span.auto-fit-text{font-weight:400}
+.footer .address-card h3 .auto-fit-text{width:auto;flex:0 1 auto;min-width:0}
+.footer .footer-email{display:flex;width:fit-content;max-width:100%;box-sizing:border-box}
+.footer .footer-email .auto-fit-text{width:auto;flex:0 1 auto;min-width:0;overflow-wrap:normal}
